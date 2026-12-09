@@ -1,0 +1,18 @@
+name = "projectduo" # must match the exact project name already shown in your
+                     # Cloudflare dashboard under Workers & Pages — confirmed
+                     # to be "projectduo", so this is already correct as-is.
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Your existing tracker HTML (and anything else static) lives in ./public.
+# Requests that don't match /api/* fall through to these files automatically.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Created by `wrangler d1 create projectduo-db` (see SETUP.md step 1).
+# Paste the database_id it prints into the line below.
+[[d1_databases]]
+binding = "DB"
+database_name = "projectduo-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
