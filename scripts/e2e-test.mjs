@@ -9,7 +9,7 @@ const worker = (await import("../src/index.js")).default;
 const env = { DB: d1, ASSETS: { fetch: async () => new Response("STATIC PAGE OK") } };
 
 function req(path, opts = {}) {
-  return new Request("https://projectduo.gbengathedesignprof.workers.dev" + path, opts);
+  return new Request("https://ace.gbengathedesignprof.workers.dev" + path, opts);
 }
 
 // 1) wrong password
