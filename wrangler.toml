@@ -14,5 +14,5 @@ binding = "ASSETS"
 # Paste the database_id it prints into the line below.
 [[d1_databases]]
 binding = "DB"
-database_name = "projectduo-db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_name = "ace-db"
+database_id = "f0ec98e8-a7f9-4ae3-9951-05af68dc6a47"
