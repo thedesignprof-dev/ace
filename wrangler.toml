@@ -1,4 +1,4 @@
-name = "projectduo" # must match the exact project name already shown in your
+name = "ace" # must match the exact project name already shown in your
                      # Cloudflare dashboard under Workers & Pages — confirmed
                      # to be "projectduo", so this is already correct as-is.
 main = "src/index.js"
