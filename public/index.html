@@ -6,7 +6,7 @@
 /* Deploy guard: this tracker only runs from its real deployed address. A saved/downloaded
    copy, or a copy re-hosted anywhere else, loads blank instead of showing the tracker. */
 (function(){
-  var ALLOWED="https://projectduo.gbengathedesignprof.workers.dev";
+  var ALLOWED="https://ace.gbengathedesignprof.workers.dev";
   if(location.origin!==ALLOWED){
     try{window.stop&&window.stop()}catch(e){}
     document.open();document.write("");document.close();
