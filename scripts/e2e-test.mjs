@@ -13,7 +13,7 @@ const ctx = { waitUntil: (p) => pending.push(p) };
 const env = { DB: d1, ASSETS: { fetch: async () => new Response("STATIC") } };
 const mailOut = [];                       // every email the Worker tries to send through Resend
 globalThis.fetch = async (url, init) => { mailOut.push({ url: String(url), body: JSON.parse(init.body) }); return new Response('{"id":"x"}', { status: 200 }); };
-const BASE = "https://projectduo.gbengathedesignprof.workers.dev";
+const BASE = "https://ace.gbengathedesignprof.workers.dev";
 let pass = 0, failN = 0;
 const check = (name, cond, extra = "") => { cond ? pass++ : failN++; console.log((cond ? "PASS " : "FAIL ") + name + (extra ? "  -> " + extra : "")); };
 async function call(path, { method = "GET", body, cookie, origin, ip } = {}) {
